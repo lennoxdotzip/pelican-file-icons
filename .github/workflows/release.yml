@@ -100,7 +100,7 @@ jobs:
 
           - **Update:** once the release is on the Pelican Plugin Hub, the panel shows an *Update* button in
             **Admin → Plugins**.
-          - **New install:** install it from the [Plugin Hub](https://hub.pelican.dev/plugins/file-icons), or in
+          - **New install:** install it from the [Plugin Hub](https://pelican.dev/plugins/file-icons), or in
             **Admin → Plugins** choose **Import from URL** and paste
             \`https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/file-icons.zip\`,
             then choose **Install** in the plugin's actions menu.

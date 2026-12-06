@@ -35,7 +35,7 @@ Pelican Panel 1.0 (tested with `v1.0.0-rc.3`). Nothing else: no Node.js and no b
 ## Installation
 
 **From the Plugin Hub:** in the admin area, open **Plugins → Browse Plugin Hub**, search for *File Icons* and
-install it. You can also find it on [hub.pelican.dev](https://hub.pelican.dev/plugins/file-icons).
+install it. You can also find it on [pelican.dev](https://pelican.dev/plugins/file-icons).
 
 **From a URL:**
 
